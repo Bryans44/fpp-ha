@@ -1,3 +1,7 @@
+## v10.5 (02-12-2026)
+
+- Updated app to version v10.5
+
 ## v10.4 (11-11-2026)
 
 - Updated app to version v10.4
