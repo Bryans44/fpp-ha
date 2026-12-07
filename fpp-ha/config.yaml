@@ -11,6 +11,7 @@ arch:
 
 startup: "services"
 boot: "auto"
+audio: true
 
 hostname: "fpp-docker"
 host_network: true  # required for DDP/sACN multicast, mDNS, E1.31; non-breaking: FPP binds to host interfaces
